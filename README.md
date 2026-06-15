@@ -32,6 +32,7 @@ Continuous Integration (CI) automates the process of integrating code changes in
 
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD platform integrated with GitHub.
 - [GitLab CI](https://docs.gitlab.com/ee/ci/) – Powerful and flexible CI/CD tool integrated with GitLab.
+- [RunMyJob](https://runmyjob.io/) – Cloud runners for GitHub Actions and GitLab CI.
 - [CircleCI](https://circleci.com/) – Fast and scalable CI service with deep GitHub/GitLab integration.
 - [Travis CI](https://travis-ci.com/) – Popular CI platform with strong open-source roots.
 - [Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) – CI/CD pipelines with support for all languages and platforms.
