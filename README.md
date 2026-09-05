@@ -1,4 +1,4 @@
-# Awesome CI [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome CI [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![GitHub Sponsors](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awesomelistsio) &nbsp; 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) &nbsp; 
@@ -85,9 +85,9 @@ Continuous Integration (CI) automates the process of integrating code changes in
 
 ## Related Awesome Lists
 
-- **[Awesome GitHub Actions](https://github.com/awesomelistsio/awesome-github-actions)** – Curated list of GitHub Actions and workflows.
-- **[Awesome DevOps](https://github.com/awesomelistsio/awesome-devops)** – DevOps tools and platforms.
-- **[Awesome Testing](https://github.com/awesomelistsio/awesome-testing)** – Resources for software testing.
+- **[Awesome GitHub Actions](https://github.com/brandonhimpfen/awesome-github-actions)** – Curated list of GitHub Actions and workflows.
+- **[Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)** – DevOps tools and platforms.
+- **[Awesome Testing](https://github.com/brandonhimpfen/awesome-testing)** – Resources for software testing.
   
 ## Contribute
 
