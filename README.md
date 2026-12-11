@@ -38,6 +38,7 @@ Continuous Integration (CI) automates the process of integrating code changes in
 - [Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) – CI/CD pipelines with support for all languages and platforms.
 - [Bitbucket Pipelines](https://bitbucket.org/product/features/pipelines) – Integrated CI/CD for Bitbucket repositories.
 - [Buildkite](https://buildkite.com/) – CI platform for running pipelines on your own infrastructure.
+- [CI Router](https://ci-router.com/) – Runs GitHub Actions jobs on the best of 15+ compute providers, chosen per job on price and speed, with a one-line `runs-on` change.
 
 ## Self-Hosted CI
 
