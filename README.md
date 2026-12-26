@@ -83,6 +83,7 @@ Continuous Integration (CI) automates the process of integrating code changes in
 - [BuildPulse](https://buildpulse.io/) – Track and fix flaky tests in CI pipelines.
 - [BuildBadges](https://shields.io/) – Add dynamic badges to your CI/CD workflows.
 - [Danger](https://danger.systems/) – Run code review automation in CI to enforce standards and conventions.
+- [WarmStash X-Ray](https://github.com/warmstash/xray) - Fail-open Linux flight recorder for GitHub Actions generating step summaries, interactive HTML/JSON reports, per-step bottleneck badges, 1 Hz resource timelines, and automatic failure autopsies.
 
 ## Related Awesome Lists
 
