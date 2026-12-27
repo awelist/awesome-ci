@@ -31,6 +31,8 @@ Continuous Integration (CI) automates the process of integrating code changes in
 
 ## CI Services
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - GitHub Action + CLI for CI release validation of Blood→Wasm npm packages (ABI checks, Vite integration).
+
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD platform integrated with GitHub.
 - [GitLab CI](https://docs.gitlab.com/ee/ci/) – Powerful and flexible CI/CD tool integrated with GitLab.
 - [CircleCI](https://circleci.com/) – Fast and scalable CI service with deep GitHub/GitLab integration.
