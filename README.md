@@ -50,6 +50,7 @@ Continuous Integration (CI) automates the process of integrating code changes in
 ## CI for Specific Languages
 
 - **Node.js / JavaScript:**
+  - [BloodKit](https://github.com/z99wE/BloodKit) – GitHub Action + CLI that packages Blood code as WebAssembly npm modules with JS/TS bindings and runs ABI checks + release validation in CI (MIT).
   - [Jest](https://jestjs.io/) – JavaScript testing framework with great CI integration.
   - [Mocha](https://mochajs.org/) – Feature-rich testing framework for Node.js.
 
