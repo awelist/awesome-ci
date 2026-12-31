@@ -44,6 +44,7 @@ Continuous Integration (CI) automates the process of integrating code changes in
 - [Woodpecker CI](https://woodpecker-ci.org/) – Lightweight and community-driven fork of Drone.
 - [Concourse CI](https://concourse-ci.org/) – CI system focused on automation and scalability.
 - [GoCD](https://www.gocd.org/) – Open-source CI/CD server by ThoughtWorks.
+- [SuperCI](https://github.com/supercorp-ai/superci) – Open-source CI orchestration tool for routing GitHub Actions and GitLab CI jobs across self-hosted machines and cloud providers, with configurable runner selection, per-job machine isolation, resource limits, and a self-hosted control plane.
 
 ## CI for Specific Languages
 
